@@ -1,0 +1,29 @@
+# --- Core application -----------------------------------------------------
+streamlit>=1.41.1
+pandas>=2.2.3
+plotly>=5.24.1
+python-dotenv>=1.0.1
+
+# --- AI agents ------------------------------------------------------------
+pydantic-ai-slim>=0.7.5
+openai>=1.59.6
+langchain>=0.3.14
+langchain-openai>=0.3.0
+langchain-community>=0.3.14
+
+# --- Market & news data ---------------------------------------------------
+yfinance>=0.2.51
+quandl>=3.7.0
+tavily-python>=0.5.0
+trafilatura>=2.0.0
+html5lib>=1.1
+lxml>=5.3.0
+
+# --- Optional: PostgreSQL storage backend ---------------------------------
+psycopg2-binary>=2.9.9
+
+# --- Optional: AutoML utilities -------------------------------------------
+flaml[automl]>=2.3.3
+
+# --- Utilities ------------------------------------------------------------
+tqdm>=4.67.1
