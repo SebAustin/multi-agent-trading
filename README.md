@@ -39,7 +39,7 @@ Each agent verifies that its prerequisites have run and returns a clear message 
 ## Architecture
 
 ```
-ai-trading-system/
+multi-agent-trading/
 ├── app/
 │   ├── main.py                  # Streamlit dashboard & agent orchestration
 │   ├── config.py                # Settings loaded from environment variables
@@ -73,8 +73,8 @@ Python · Streamlit · PydanticAI · Pydantic · OpenAI API · LangChain · yfin
 ### 2. Install
 
 ```bash
-git clone https://github.com/<your-username>/ai-trading-system.git
-cd ai-trading-system
+git clone https://github.com/SebAustin/multi-agent-trading.git
+cd multi-agent-trading
 
 python3 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
